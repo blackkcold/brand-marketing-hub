@@ -1,0 +1,9 @@
+# Rights and scope
+
+[MITNC-1.0](LICENSE) is a supplemental license and rights reservation solely for original contributions that blackkcold personally owns and is authorized to license. Its Section 2 excludes Anthropic/Claude-related excluded parties from the grant for those covered contributions.
+
+This is not a blanket license to the repository's content. In particular, no grant is made on behalf of vivo or any employer, third-party rights holder, client or partner. vivo names, wordmarks (including `assets/vivo-deck/vivo_wordmark_white.png`), branding, brand-specific guidelines, referenced templates, sample presentation decks, logos, visual assets, and material whose ownership or authority is unclear are excluded from this grant. Employer-owned or employer-controlled code and materials are likewise excluded even if committed from the maintainer's account. Third-party dependencies and their applicable license terms remain unchanged.
+
+No endorsement or affiliation is implied by this license; no trademark or other third-party permission is conveyed. Existing permissions from the relevant rights holders remain in effect under their original terms. The rights reservation applies prospectively to covered material and is not a technical access block or retroactive revocation.
+
+The repository's existing public-template boundary remains in force: do not commit confidential/internal master decks, internal-only imagery or proprietary fonts without proper authorization.
