@@ -316,3 +316,6 @@ See `brand/vivo/README.md`.
 ## Version
 
 Current Skill version: **v4.1.2 (Unreleased)**
+## License and rights scope
+
+[MITNC-1.0](LICENSE) is limited to original contributions that the maintainer personally owns and is authorized to license. Its Section 2 reserves rights against Anthropic/Claude-related excluded parties only for that covered material. Employer-owned and third-party work, vivo marks and branding, brand-specific design materials, templates, sample decks, dependencies and material of unclear ownership are not relicensed. See [NOTICE](NOTICE); existing permissions and the public-template boundary are unchanged.
